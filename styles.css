@@ -732,6 +732,16 @@ a:focus-visible {
     font-size: 1.1rem;
 }
 
+.cta .cta-contact {
+    margin: 1.25rem auto 0;
+    font-size: .95rem;
+}
+
+.cta-contact a {
+    color: var(--cream-deep);
+    font-weight: 700;
+}
+
 /* Footer */
 .site-footer {
     background: var(--green-900);
@@ -763,6 +773,22 @@ a:focus-visible {
 
 .footer-link {
     color: var(--cream-deep);
+    font-weight: 700;
+}
+
+.footer-contact {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 1.25rem;
+}
+
+.footer-contact a {
+    color: var(--cream-deep);
+    font-weight: 500;
+}
+
+.footer-contact .footer-link {
     font-weight: 700;
 }
 
@@ -862,6 +888,10 @@ a:focus-visible {
     .footer-inner {
         flex-direction: column;
         text-align: center;
+    }
+
+    .footer-contact {
+        justify-content: center;
     }
 }
 

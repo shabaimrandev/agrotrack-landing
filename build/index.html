@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>AgroTrack Nigeria — Farm produce, tracked from field to buyer</title>
+    <meta name="description"
+        content="AgroTrack is a Nigerian agricultural logistics platform connecting farmers, buyers and aggregators, with live dispatch tracking from farm gate to delivery." />
+    <meta name="theme-color" content="#14532d" />
+    <link rel="icon" href="favicon.ico" sizes="48x48" />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+
+    <!-- Share Preview tags -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="AgroTrack Nigeria — Farm produce, tracked from field to buyer" />
+    <meta property="og:description" content="Track farm produce from farm gate to delivery. Built for Nigerian farmers, buyers and aggregators." />
+    <meta property="og:image" content="https://agrotrack-nigeria.vercel.app/og-image.png" />
+    <meta property="og:url" content="https://agrotrack-nigeria.vercel.app/" />
+    <meta name="twitter:card" content="summary_large_image" />
+</head>
+
+<body>
+
+    <header class="site-header" id="top">
+        <div class="container nav">
+            <a href="#top" class="brand" aria-label="AgroTrack home">
+                <svg class="brand-icon" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M7 20h10" />
+                    <path d="M10 20c5.5-2.5.8-6.4 3-10" />
+                    <path
+                        d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z" />
+                    <path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z" />
+                </svg>
+                <span>AgroTrack</span>
+            </a>
+
+            <nav class="nav-links" id="navLinks" aria-label="Primary">
+                <a href="#about">About</a>
+                <a href="#roles">Who it's for</a>
+                <a href="#how">How it works</a>
+                <a href="#features">Features</a>
+                <a href="#" class="btn btn-primary btn-sm nav-cta" data-app-link>Open AgroTrack</a>
+            </nav>
+
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false"
+                aria-controls="navLinks">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- HERO -->
+        <section class="hero">
+            <div class="container hero-grid">
+                <div class="hero-copy reveal">
+                    <p class="eyebrow">Agricultural logistics for Nigeria</p>
+                    <h1>Move farm produce from field to buyer — <em>tracked every step.</em></h1>
+                    <p class="lead">
+                        AgroTrack connects farmers, buyers and aggregators on one platform, so every
+                        dispatch has a clear status, a clear owner and a clear destination.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#" class="btn btn-primary" data-app-link>Open AgroTrack
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M5 12h14M13 6l6 6-6 6" />
+                            </svg>
+                        </a>
+                        <a href="#how" class="btn btn-ghost">See how it works</a>
+                    </div>
+                    <ul class="hero-points">
+                        <li>Phone + OTP sign in</li>
+                        <li>No passwords to forget</li>
+                        <li>Built for Nigerian produce</li>
+                    </ul>
+                </div>
+
+                <div class="hero-visual reveal" aria-hidden="true">
+                    <div class="dispatch-card">
+                        <div class="dc-top">
+                            <span class="dc-ref">DPT-00104</span>
+                            <span class="status-pill in-transit">In transit</span>
+                        </div>
+                        <div class="dc-produce">
+                            <strong>Tomatoes</strong>
+                            <span>120 baskets</span>
+                        </div>
+                        <div class="dc-route">
+                            <div class="dc-stop">
+                                <i class="dot dot-start"></i>
+                                <div><small>From</small><span>Farm gate, Kaduna</span></div>
+                            </div>
+                            <div class="dc-line"></div>
+                            <div class="dc-stop">
+                                <i class="dot dot-end"></i>
+                                <div><small>To</small><span>Buyer warehouse, Abuja</span></div>
+                            </div>
+                        </div>
+                        <div class="dc-progress">
+                            <span class="on"></span><span class="on"></span><span></span><span></span>
+                        </div>
+                        <div class="dc-labels"><small>Active</small><small>In
+                                transit</small><small>Arrived</small><small>Completed</small></div>
+                        <p class="dc-note">Sample dispatch for illustration</p>
+                    </div>
+                    <div class="blob blob-1"></div>
+                    <div class="blob blob-2"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ABOUT -->
+        <section class="section" id="about">
+            <div class="container narrow reveal">
+                <p class="eyebrow">What is AgroTrack</p>
+                <h2>One shared view of the produce journey</h2>
+                <p class="lead center">
+                    Moving tomatoes, rice, pepper, maize and yam across Nigeria usually runs on phone calls,
+                    paper notes and trust. AgroTrack replaces the guesswork with a single platform where
+                    farmers log dispatches, aggregators receive them, and buyers confirm delivery.
+                </p>
+            </div>
+
+            <div class="container pillars">
+                <article class="pillar reveal">
+                    <div class="icon" aria-hidden="true">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="12" cy="12" r="9" />
+                            <path d="M12 7v5l3 2" />
+                        </svg>
+                    </div>
+                    <h3>Know where it is</h3>
+                    <p>Every dispatch moves through clear statuses, so nobody has to ask "has it arrived yet?"</p>
+                </article>
+                <article class="pillar reveal">
+                    <div class="icon" aria-hidden="true">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+                            <circle cx="9" cy="7" r="4" />
+                            <path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75" />
+                        </svg>
+                    </div>
+                    <h3>Everyone in one place</h3>
+                    <p>Farmers, buyers and aggregators work from the same record instead of separate notes.</p>
+                </article>
+                <article class="pillar reveal">
+                    <div class="icon" aria-hidden="true">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="3" y="11" width="18" height="11" rx="2" />
+                            <path d="M7 11V7a5 5 0 0 1 10 0v4" />
+                        </svg>
+                    </div>
+                    <h3>Simple, secure access</h3>
+                    <p>Sign in with your phone number and a one-time code. Each role sees only its own dashboard.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- ROLES -->
+        <section class="section section-tint" id="roles">
+            <div class="container">
+                <div class="section-head reveal">
+                    <p class="eyebrow">Who it's for</p>
+                    <h2>Built around the people who move produce</h2>
+                </div>
+
+                <div class="roles-grid">
+                    <article class="role-card reveal">
+                        <span class="role-tag">Farmers</span>
+                        <h3>Sell and ship with less friction</h3>
+                        <ul>
+                            <li>Publish produce listings with price and quantity</li>
+                            <li>Log a dispatch and assign an aggregator</li>
+                            <li>Mark loads as in transit and follow them to delivery</li>
+                        </ul>
+                    </article>
+                    <article class="role-card reveal">
+                        <span class="role-tag">Buyers</span>
+                        <h3>Order and confirm with confidence</h3>
+                        <ul>
+                            <li>Browse live listings from farmers</li>
+                            <li>Order straight from a listing with a delivery state</li>
+                            <li>Confirm receipt when produce arrives</li>
+                        </ul>
+                    </article>
+                    <article class="role-card reveal">
+                        <span class="role-tag">Aggregators</span>
+                        <h3>See what's coming to your warehouse</h3>
+                        <ul>
+                            <li>View incoming dispatches assigned to you</li>
+                            <li>Mark loads as arrived on receipt</li>
+                            <li>Keep an eye on warehouse inventory</li>
+                        </ul>
+                    </article>
+                    <article class="role-card reveal">
+                        <span class="role-tag">Admins</span>
+                        <h3>Oversight across the platform</h3>
+                        <ul>
+                            <li>Review registered users and their roles</li>
+                            <li>See all dispatches in one table</li>
+                            <li>Spot problems before they grow</li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- HOW IT WORKS -->
+        <section class="section" id="how">
+            <div class="container">
+                <div class="section-head reveal">
+                    <p class="eyebrow">How it works</p>
+                    <h2>From farm gate to confirmed delivery</h2>
+                    <p class="lead center">Every dispatch follows the same four-step journey, with a clear person
+                        responsible for each move.</p>
+                </div>
+
+                <ol class="steps">
+                    <li class="step reveal">
+                        <span class="step-num">1</span>
+                        <h3>Active</h3>
+                        <p>A farmer logs the dispatch: produce, quantity, destination and the assigned aggregator.</p>
+                    </li>
+                    <li class="step reveal">
+                        <span class="step-num">2</span>
+                        <h3>In transit</h3>
+                        <p>The farmer marks the load as on its way. Everyone involved sees the update.</p>
+                    </li>
+                    <li class="step reveal">
+                        <span class="step-num">3</span>
+                        <h3>Arrived</h3>
+                        <p>The aggregator confirms arrival. If no aggregator is assigned, the buyer can do it.</p>
+                    </li>
+                    <li class="step reveal">
+                        <span class="step-num">4</span>
+                        <h3>Completed</h3>
+                        <p>The buyer confirms receipt and the dispatch is closed out.</p>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <!-- FEATURES -->
+        <section class="section section-dark" id="features">
+            <div class="container">
+                <div class="section-head reveal">
+                    <p class="eyebrow eyebrow-light">Features</p>
+                    <h2>Everything you need, nothing you don't</h2>
+                </div>
+
+                <div class="features-grid">
+                    <article class="feature reveal">
+                        <h3>Dispatch tracking</h3>
+                        <p>Reference numbers like DPT-00104 and live status for every load.</p>
+                    </article>
+                    <article class="feature reveal">
+                        <h3>Marketplace listings</h3>
+                        <p>Farmers publish what they have, at what price, in what unit.</p>
+                    </article>
+                    <article class="feature reveal">
+                        <h3>Order from listing</h3>
+                        <p>Buyers order directly and a dispatch is created automatically.</p>
+                    </article>
+                    <article class="feature reveal">
+                        <h3>Aggregator assignment</h3>
+                        <p>Every manual dispatch is tied to an aggregator from the start.</p>
+                    </article>
+                    <article class="feature reveal">
+                        <h3>Warehouse inventory</h3>
+                        <p>Aggregators get a view of the produce they are holding.</p>
+                    </article>
+                    <article class="feature reveal">
+                        <h3>Role-based dashboards</h3>
+                        <p>Four dashboards, each showing only what that role needs.</p>
+                    </article>
+                    <article class="feature reveal">
+                        <h3>Phone + OTP sign in</h3>
+                        <p>No passwords. A one-time code to your phone gets you in.</p>
+                    </article>
+                    <article class="feature reveal">
+                        <h3>State-aware delivery</h3>
+                        <p>Destinations are tied to Nigerian states for cleaner records.</p>
+                    </article>
+                </div>
+
+                <div class="produce reveal">
+                    <p class="produce-label">Produce supported</p>
+                    <ul class="chips">
+                        <li>Tomatoes</li>
+                        <li>Rice</li>
+                        <li>Pepper</li>
+                        <li>Maize</li>
+                        <li>Yam</li>
+                    </ul>
+                    <p class="produce-label">Units</p>
+                    <ul class="chips chips-soft">
+                        <li>Kg</li>
+                        <li>Bag</li>
+                        <li>Basket</li>
+                        <li>Tuber</li>
+                        <li>Ton</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA -->
+        <section class="cta">
+            <div class="container cta-inner reveal">
+                <h2>Ready to track your next dispatch?</h2>
+                <!-- <p>Open the app, sign in with your phone number and get moving.</p> -->
+
+                <p>We're opening to our first users now. Message us for early access.</p>
+                <a href="#" class="btn btn-light" data-app-link>Open AgroTrack
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M5 12h14M13 6l6 6-6 6" />
+                    </svg>
+                </a>
+                <p class="cta-contact">Questions? <a href="https://wa.me/234XXXXXXXXXX" target="_blank" rel="noopener">Message us on WhatsApp</a></p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <a href="#top" class="brand brand-footer">
+                <svg class="brand-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M7 20h10" />
+                    <path d="M10 20c5.5-2.5.8-6.4 3-10" />
+                    <path
+                        d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z" />
+                    <path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z" />
+                </svg>
+                <span>AgroTrack Nigeria</span>
+            </a>
+            <p>&copy; <span id="year">2026</span> AgroTrack Nigeria. Built in Nigeria.</p>
+            <div class="footer-contact">
+                <a href="https://wa.me/2348153244763" target="_blank" rel="noopener">WhatsApp</a>
+                <a href="mailto:shabaimrandev@gmail.com">Email</a>
+                <a href="#" class="footer-link" data-app-link>Go to the app</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
